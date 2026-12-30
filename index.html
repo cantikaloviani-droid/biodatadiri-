@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata Diri - Proyek Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <!-- Tombol Ganti Tema (Dark / Light Mode) -->
+        <div class="top-bar">
+            <button id="themeToggle" class="btn-theme">🌙 Mode Gelap</button>
+        </div>
+
+        <!-- Header / Profil Utama -->
+        <header class="profile-header">
+            <img src="c:\Users\Mohammad apriansyah\Downloads\foto profil.jpeg" alt="Foto Profil" class="profile-img">
+            <h1>Anastasya</h1>
+            <p class="subtitle">Mahasiswa Sistem Informasi | Web Developer Pemula</p>
+        </header>
+
+        <!-- Bagian Tentang Saya -->
+        <section class="card">
+            <h2>Tentang Saya</h2>
+            <p>
+                Halo! Saya adalah seorang yang antusias belajar pemrograman web, khususnya HTML, CSS, dan JavaScript. 
+                Saya senang membuat tampilan website yang rapi, sederhana, dan mudah digunakan.
+            </p>
+        </section>
+
+        <!-- Bagian Informasi Pribadi -->
+        <section class="card">
+            <h2>Biodata Singkat</h2>
+            <ul class="info-list">
+                <li><strong>Nama Lengkap:</strong> Anastasya</li>
+                <li><strong>Tempat, Tgl Lahir:</strong> Jakarta, 1 Januari 2000</li>
+                <li><strong>Alamat:</strong> Indonesia</li>
+                <li><strong>Email:</strong> cantikaloviani@gmail. com</li>
+                <li><strong>Hobi:</strong> Membaca, Olah Vokal, Coding</li>
+            </ul>
+        </section>
+
+        <!-- Bagian Keahlian -->
+        <section class="card">
+            <h2>Keahlian</h2>
+            <div class="skills">
+                <span class="skill-badge">HTML</span>
+                <span class="skill-badge">CSS</span>
+                <span class="skill-badge">JavaScript</span>
+                <span class="skill-badge">Microsoft Office</span>
+            </div>
+        </section>
+
+        <!-- Bagian Interaktif JavaScript -->
+        <section class="card center">
+            <h2>Sapa Saya</h2>
+            <p id="greetingText">Klik tombol di bawah untuk melihat pesan sapaan!</p>
+            <button id="greetBtn" class="btn-primary">Tampilkan Sapaan</button>
+            <button id="contactBtn" class="btn-secondary">Lihat Kontak</button>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; <span id="year"></span> Biodata Diri. Dibuat dengan HTML, CSS & JS.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
